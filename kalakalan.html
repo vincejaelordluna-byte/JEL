@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Three Centered Images</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            color: #1D3557;
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .image-container img {
+            width: 250px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .button-container button {
+            padding: 12px 25px;
+            background-color: #1D3557;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .button-container button:hover {
+            background-color: #457B9D;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>KALAKALAN 10-HALCON</h1>
+
+    <div class="image-container">
+        <img src="arellano.jpeg" alt="First Image">
+        <img src="ayesha.jpeg" alt="Second Image">
+        <img src="flores.jpeg" alt="Third Image">
+    </div>
+
+    <div class="button-container">
+        <button onclick="window.location.href='arellano.html'">Arellano</button>
+        <button onclick="window.location.href='ayesha.html'">Ayesha</button>
+        <button onclick="window.location.href='flores.html'">Flores</button>
+    </div>
+
+</body>
+</html>
